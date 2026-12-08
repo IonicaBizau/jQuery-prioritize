@@ -31,11 +31,6 @@ yarn add jquery-prioritize
  // Result: "Hello" -> "Beautiful" -> "World!"
 ```
 
-## :memo: Documentation
-
-### `getPriorityFor()`
-Get a good priority
-
 ## :question: Get Help
 
 There are a few ways to get help:

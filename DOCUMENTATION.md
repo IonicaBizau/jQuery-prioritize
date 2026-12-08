@@ -1,7 +1,4 @@
 ## Documentation
 
-You can see below the API reference of this module.
-
-### `getPriorityFor()`
-Get a good priority
+There is currently no API documentation. Refer to the [README.md](README.md) file for details.
 
