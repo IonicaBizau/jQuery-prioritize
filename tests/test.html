@@ -39,8 +39,19 @@ $go2.on('click',     3, function () { console.log ('this');     });
 $go2.on('click',     2, function () { console.log ('not');      });
         </pre>
         <button id="go2">Test 3</button>
+
+        <br/>
+        <pre>
+// test 4 (simple event handlers, #15)
+var $go3 = $("#go3");
+$go3.click(function () { console.log('Simple'); });
+$go3.on('click', function () { console.log('handlers'); });
+$go3.on('click', 0.5, function () { console.log('Still'); });
+$go3.on('click', { priority: 3 }, function () { console.log('work!'); });
+        </pre>
+        <button id="go3">Test 4</button>
         <script src="http://code.jquery.com/jquery-1.10.2.min.js"></script>
-        <script src="../src/jquery-prioritize.js"></script>
+        <script src="../lib/index.js"></script>
         <script src="functions.js"></script>
     </body>
 </html>

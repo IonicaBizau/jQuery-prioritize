@@ -21,3 +21,10 @@ $go2.on('click',     6, function () { console.log ('plugin?');  });
 $go2.on('mouseover', 1, function () { console.log ('Is --');    });
 $go2.on('click',     3, function () { console.log ('this');     });
 $go2.on('click',     2, function () { console.log ('not');      });
+
+// test 4 (simple event handlers, #15)
+var $go3 = $("#go3");
+$go3.click(function () { console.log('Simple'); });
+$go3.on('click', function () { console.log('handlers'); });
+$go3.on('click', 0.5, function () { console.log('Still'); });
+$go3.on('click', { priority: 3 }, function () { console.log('work!'); });
